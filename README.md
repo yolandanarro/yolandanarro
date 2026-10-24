@@ -63,4 +63,6 @@ Rediseño de una pantalla de inicio de sesión aplicando principios de UI, jerar
 
 ## 📫 Let's connect
 
-[LinkedIn](https://TU-ENLACE-LINKEDIN) · [Email](mailto:TU-CORREO@ejemplo.com)
+🔗 **LinkedIn:** [Yolanda Narro](https://www.linkedin.com/in/tu-usuario)
+💻 **GitHub:** [yolandanarro](https://github.com/yolandanarro)
+📧 **Email:** [tu-correo@ejemplo.com](mailto:tu-correo@ejemplo.com)
