@@ -12,7 +12,7 @@ Diseñé una app para registrar gastos e ingresos, consultar presupuestos y segu
 
 En una de las cinco pruebas de usabilidad, una participante confundió el total de gastos con el saldo disponible. Ajusté la jerarquía visual de Inicio y renombré la sección a **Distribución de gastos** para distinguir ambas cifras.
 
-[Explorar Ritmo en Figma](https://www.figma.com/design/X3e1fhgaz1tLjsg9HKoNd6/ProyectoFinal_Sprint14_YolandaNarro?node-id=1-7)
+[Ver el caso de estudio de Ritmo en Figma](https://www.figma.com/design/X3e1fhgaz1tLjsg9HKoNd6/ProyectoFinal_Sprint14_YolandaNarro?node-id=623-2025)
 
 ### App web de gestión de suscripciones
 
