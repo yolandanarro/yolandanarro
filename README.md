@@ -1,68 +1,39 @@
-## Hola, soy Yolanda 👋
+# Yolanda Narro · UX/UI Designer Junior
 
-### UX/UI Designer en formación
+Diseño aplicaciones móviles e interfaces web. Terminé el bootcamp de UX/UI Design de TripleTen en diciembre de 2026. Mi experiencia en operaciones de restaurantes incluye la implementación de Xetux, el análisis de retroalimentación de clientes y la coordinación con equipos de servicio, cocina y dirección.
 
-Soy **Yolanda Narro**, UX/UI Designer en formación, con experiencia profesional en operaciones, implementación de sistemas, organización de información y mejora de procesos.
+[LinkedIn](https://www.linkedin.com/in/yolanda-narro/) · [Correo](mailto:yolandanarro@gmail.com)
 
-Actualmente estoy cursando el **UX/UI Design Bootcamp de TripleTen**, donde desarrollo proyectos centrados en investigación, usabilidad y diseño de experiencias digitales.
+## Proyectos UX/UI
 
-Mi experiencia en operaciones me enseñó a identificar problemas, analizar necesidades, organizar información y buscar soluciones que funcionen en la práctica. Con el tiempo descubrí que esta forma de pensar también se relaciona con lo que más disfruto del diseño: entender a las personas, identificar puntos de fricción y convertir problemas en experiencias más claras, funcionales e intuitivas.
+### Ritmo · App móvil de finanzas personales
 
----
+Diseñé una app para registrar gastos e ingresos, consultar presupuestos y seguir metas de ahorro. Analicé respuestas de una encuesta, definí los flujos principales y creé wireframes, un prototipo interactivo y un UI kit en Figma.
 
-## 🛠️ Skills
+En una de las cinco pruebas de usabilidad, una participante confundió el total de gastos con el saldo disponible. Ajusté la jerarquía visual de Inicio y renombré la sección a **Distribución de gastos** para distinguir ambas cifras.
 
-**Design:** Figma · Wireframing · Prototyping · User Flows · Usability Testing · Design Systems · Information Architecture
-
-**Research & Problem Solving:** User Research · Customer Feedback Analysis · Process Improvement · Problem Solving
-
-**Tools:** Figma · Google Workspace
-
----
-
-## 📱 UX/UI Projects
+[Explorar Ritmo en Figma](https://www.figma.com/design/X3e1fhgaz1tLjsg9HKoNd6/ProyectoFinal_Sprint14_YolandaNarro?node-id=1-7)
 
 ### App web de gestión de suscripciones
-Diseño de una interfaz para gestionar suscripciones de servicios digitales, incluyendo búsqueda, edición y cancelación.
 
-**Tools & Skills:** Figma · Auto Layout · Variables · Responsive Design · UI Patterns
+Diseñé una interfaz para consultar, buscar, editar y cancelar suscripciones desde una misma pantalla. Creé el wireframe en Excalidraw y pasé a una interfaz con filtros en Figma. A partir de la retroalimentación de un revisor, ajusté el encabezado y el espaciado para aprovechar mejor el espacio.
 
-🔗 [View Project](https://TU-ENLACE-AQUI)
+[Ver la interfaz web en Figma](https://www.figma.com/design/PB80UDdtPuqZvcf5L20jvn/YolandaNarro-Sprint10?node-id=5012-51)
 
-### App de gestión de turnos públicos
-Diseño de una experiencia móvil para reservar turnos de servicios públicos utilizando principios de Atomic Design y componentes reutilizables.
+### Otros ejercicios de diseño
 
-**Tools & Skills:** Figma · Atomic Design · Components · Interaction States · User Flows
+- **Gestión de turnos públicos.** Diseñé una pantalla móvil de reserva con selección de sede, trámite y horario. Construí componentes reutilizables con estados de interacción y documenté su estructura en Figma.
+- **Rediseño de inicio de sesión.** Revisé la jerarquía visual de una pantalla de acceso y construí componentes reutilizables para botones y campos, con sus variantes y estados.
 
-🔗 [View Project](https://TU-ENLACE-AQUI)
+## Habilidades
 
-### Rediseño de pantalla de inicio de sesión
-Rediseño de una pantalla de inicio de sesión aplicando principios de UI, jerarquía visual y un sistema de componentes reutilizables.
+- **Diseño:** arquitectura de información, flujos de usuario, wireframing, prototipado, Auto Layout y componentes reutilizables.
+- **Investigación UX:** análisis de encuestas y pruebas de usabilidad.
+- **Herramientas:** Figma, FigJam, Excalidraw, Google Sheets y Google Forms.
 
-**Tools & Skills:** Figma · Auto Layout · Component Variants · Typography · Design Systems
+## Formación e idiomas
 
-🔗 [View Project](https://TU-ENLACE-AQUI)
-
----
-
-## 🎓 Education
-
-- **UX/UI Design Bootcamp** — TripleTen (2026)
-- **Bachelor's Degree in Gastronomy and Administration** — Le Cordon Bell IEST Anáhuac (2016–2020)
-- **Associate Degree in General Studies** — San Jacinto College (2013–2015)
-
----
-
-## 🌎 Languages
-
-- Spanish — Native
-- English — Advanced (C1)
-- Italian — Basic, currently learning
-
----
-
-## 📫 Let's connect
-
-🔗 **LinkedIn:** [Yolanda Narro](https://www.linkedin.com/in/tu-usuario)
-💻 **GitHub:** [yolandanarro](https://github.com/yolandanarro)
-📧 **Email:** [yolandanarro](mailto:yolandanarro@gmail.com)
+- **TripleTen** · UX/UI Design Bootcamp · Finalizado en diciembre de 2026.
+- **Le Cordon Bleu IEST Anáhuac** · Licenciatura en Gastronomía y Administración · 2016–2020.
+- **San Jacinto College** · Associate Degree in General Studies.
+- **Idiomas:** español nativo, inglés avanzado e italiano básico.
